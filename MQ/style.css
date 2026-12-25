@@ -1,0 +1,117 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: cadetblue;
+}
+
+.box{
+    height: 150px;
+    width: 150px;
+    border: 1px solid black;
+}
+
+/* letes syntax */
+
+@media (width<=400px) {
+    body{
+        background-color: blue;
+    }
+
+    .container{
+        background-color: blueviolet;
+    }
+
+    .box{
+        background-color:coral;
+    }
+
+    
+}
+
+/* orientation */
+
+@media(orientation: landscape){
+    body{
+        background-color: aquamarine;
+    }
+
+    .container{
+        display: flex;
+    }
+
+    .box{
+        background-color: aqua;
+    }
+}
+
+@media(orientation: portrait){
+    body{
+        background-color: cadetblue;
+    }
+}
+
+/* old syntax */
+
+/* @media (min-width: 576px) {
+  body {
+    background-color: rgb(86, 19, 241);
+  }
+
+  .box {
+    border: 3px solid black;
+  }
+
+  .container {
+    justify-content: space-evenly;
+  }
+} */
+
+/* @media (max-width: 768px) {
+  body {
+    background-color: rgb(5, 189, 173);
+  }
+
+  .box {
+    border: 3px solid red;
+  }
+
+  .container {
+    justify-content: space-evenly;
+  }
+} */
+
+/* both combine */
+
+/* @media (min-width: 768px) and (max-width: 990px) {
+  body {
+    background-color: rgb(5, 189, 36);
+  }
+
+  .box {
+    border: 3px solid pink;
+  }
+
+  .container {
+    justify-content: space-between;
+  }
+}  */
+
+/* media queries */
+
+@media print and (max-width: 768px) {
+  body {
+    background-color: rgb(255, 255, 255);
+  }
+
+  .box {
+    border: 3px solid black;
+  }
+
+  .container {
+    justify-content: space-around;
+  }
+}
